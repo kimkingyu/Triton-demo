@@ -1,0 +1,3 @@
+# Keep published source and historical evidence byte-for-byte across platforms.
+# In particular, do not normalize the archived JSON/logs or retained licenses.
+* -text

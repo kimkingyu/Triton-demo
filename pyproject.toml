@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triton-gpu-kernel-lab"
+version = "0.1.0"
+description = "GPU kernels and an FX/MLIR static inference compiler with Triton and optional TileLang backends"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.14.1",
+    "triton>=3.8,<3.9",
+    "numpy>=2,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+tilelang = ["tilelang==0.1.15"]
+tilelang-nvcc = [
+    "tilelang[nvcc]==0.1.15",
+    "nvidia-cuda-nvcc==13.0.88",
+    "nvidia-cuda-cccl==13.0.85",
+    "nvidia-cuda-crt==13.0.88",
+    "nvidia-nvvm==13.0.88",
+]
+benchmark-reference = ["liger-kernel==0.8.5"]
+
+[tool.setuptools]
+packages = ["kernel_lab", "tensor_compiler"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+junit_family = "xunit2"

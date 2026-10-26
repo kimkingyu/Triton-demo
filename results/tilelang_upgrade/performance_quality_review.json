@@ -1,0 +1,622 @@
+{
+  "scope": "Post-hoc negative-control quality review, separate from integrity verification; no samples removed or rerun for favorable values",
+  "cohort": "results/dual_backend_benchmark/20261023T100152_841029Z_6b73a522cc854542bbb0227fd119194a",
+  "controls": [
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "305c28fa854b6f3c77c7b716f26152b83b7edfdccd5860aa3c5eab6f5bf5d98f",
+      "off_graph_median_ms": 0.0013230000040493906,
+      "on_graph_median_ms": 0.0013289999915286899,
+      "off_over_on": 0.9954853367061366
+    },
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "cf4a70dd9f82ad2e9e131f0be23c9fd560b35f0222eb8837bf1c19ee289d774f",
+      "off_graph_median_ms": 0.001398000051267445,
+      "on_graph_median_ms": 0.001324000011663884,
+      "off_over_on": 1.0558912680903716
+    },
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "de6996af64018c120e1596e771f388e32cc315eaa65a22454e188935fa2fe41a",
+      "off_graph_median_ms": 0.0043020001612603664,
+      "on_graph_median_ms": 0.0042119999416172504,
+      "off_over_on": 1.021367573810687
+    },
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "fc66ea10465911b69fa343a021cd44e8a3108a31cdfa34dac9d5b9a9d290c8d1",
+      "off_graph_median_ms": 0.004174999892711639,
+      "on_graph_median_ms": 0.004206000128760934,
+      "off_over_on": 0.9926295208986532
+    },
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "e54da90e88a2a71b778a363795637b8fb3a6b7ebce660a460b6cf5f07ce0526e",
+      "off_graph_median_ms": 0.003155000042170286,
+      "on_graph_median_ms": 0.003165000001899898,
+      "off_over_on": 0.9968404550636306
+    },
+    {
+      "run": "float16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "db720fa31f929bfe35f22d71c97272c5f3fd81c13b6d9f6a1f7c63f539000693",
+      "off_graph_median_ms": 0.004332999931648374,
+      "on_graph_median_ms": 0.004298000130802393,
+      "off_over_on": 1.0081432758913031
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "305c28fa854b6f3c77c7b716f26152b83b7edfdccd5860aa3c5eab6f5bf5d98f",
+      "off_graph_median_ms": 0.0013679999974556267,
+      "on_graph_median_ms": 0.001297999988310039,
+      "off_over_on": 1.053929129257332
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "cf4a70dd9f82ad2e9e131f0be23c9fd560b35f0222eb8837bf1c19ee289d774f",
+      "off_graph_median_ms": 0.0013129999861121178,
+      "on_graph_median_ms": 0.0013219999964348972,
+      "off_over_on": 0.9931921253048032
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "de6996af64018c120e1596e771f388e32cc315eaa65a22454e188935fa2fe41a",
+      "off_graph_median_ms": 0.0015750000020489097,
+      "on_graph_median_ms": 0.0016049999976530671,
+      "off_over_on": 0.981308413926464
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "fc66ea10465911b69fa343a021cd44e8a3108a31cdfa34dac9d5b9a9d290c8d1",
+      "off_graph_median_ms": 0.0016870000399649143,
+      "on_graph_median_ms": 0.0016530000139027834,
+      "off_over_on": 1.0205686786304713
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "e54da90e88a2a71b778a363795637b8fb3a6b7ebce660a460b6cf5f07ce0526e",
+      "off_graph_median_ms": 0.0012909999932162464,
+      "on_graph_median_ms": 0.001285000005736947,
+      "off_over_on": 1.004669250935807
+    },
+    {
+      "run": "float16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "db720fa31f929bfe35f22d71c97272c5f3fd81c13b6d9f6a1f7c63f539000693",
+      "off_graph_median_ms": 0.001491999952122569,
+      "on_graph_median_ms": 0.0015010000206530094,
+      "off_over_on": 0.99400395176109
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "305c28fa854b6f3c77c7b716f26152b83b7edfdccd5860aa3c5eab6f5bf5d98f",
+      "off_graph_median_ms": 0.0013219999964348972,
+      "on_graph_median_ms": 0.0013259999686852098,
+      "off_over_on": 0.9969834296042415
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "cf4a70dd9f82ad2e9e131f0be23c9fd560b35f0222eb8837bf1c19ee289d774f",
+      "off_graph_median_ms": 0.0013099999632686377,
+      "on_graph_median_ms": 0.0013330000219866633,
+      "off_over_on": 0.9827456426566692
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "de6996af64018c120e1596e771f388e32cc315eaa65a22454e188935fa2fe41a",
+      "off_graph_median_ms": 0.001623000018298626,
+      "on_graph_median_ms": 0.0016199999954551458,
+      "off_over_on": 1.001851865957961
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "fc66ea10465911b69fa343a021cd44e8a3108a31cdfa34dac9d5b9a9d290c8d1",
+      "off_graph_median_ms": 0.0016959999920800328,
+      "on_graph_median_ms": 0.0017419999931007624,
+      "off_over_on": 0.97359356991796
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "e54da90e88a2a71b778a363795637b8fb3a6b7ebce660a460b6cf5f07ce0526e",
+      "off_graph_median_ms": 0.001484000007621944,
+      "on_graph_median_ms": 0.0013359999866224825,
+      "off_over_on": 1.1107784599411694
+    },
+    {
+      "run": "float16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "float16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "db720fa31f929bfe35f22d71c97272c5f3fd81c13b6d9f6a1f7c63f539000693",
+      "off_graph_median_ms": 0.0023270000237971544,
+      "on_graph_median_ms": 0.0015190000412985682,
+      "off_over_on": 1.531928874608746
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "725ab15f52746f4312b5ae24902844ecc06eb0b0c1ee76c06db6e23c02549272",
+      "off_graph_median_ms": 0.0013129999861121178,
+      "on_graph_median_ms": 0.0022009999956935644,
+      "off_over_on": 0.5965470189373507
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "65041f85baef128f6f89e540c9abd865eb66c2b7bcfddd59f605338453910ecb",
+      "off_graph_median_ms": 0.0013160000089555979,
+      "on_graph_median_ms": 0.002202000003308058,
+      "off_over_on": 0.5976385136142485
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "d520169e379b98f70f9d58778f863c6c0a84726b1bce1caad3497916eb10ef9b",
+      "off_graph_median_ms": 0.0015750000020489097,
+      "on_graph_median_ms": 0.001596999994944781,
+      "off_over_on": 0.9862241747241633
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "0217700aa9ce5c51c8da4392f8840c2e00c92d690d0af6d43c2c299658f0585f",
+      "off_graph_median_ms": 0.0016760000144131482,
+      "on_graph_median_ms": 0.001706999959424138,
+      "off_over_on": 0.9818395162578399
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "b343440c19ea1b2c8e6e11920c0a073b173e069d6afc4098882744c65b023257",
+      "off_graph_median_ms": 0.001306000049225986,
+      "on_graph_median_ms": 0.0013020000187680125,
+      "off_over_on": 1.0030722199695192
+    },
+    {
+      "run": "bfloat16_rep01",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "8ef40a61050b2869db72f2c636fc5829015f3470ae3c872aa0abe5e8ccc6fd4c",
+      "off_graph_median_ms": 0.001512999995611608,
+      "on_graph_median_ms": 0.0015119999879971147,
+      "off_over_on": 1.0006613807026665
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "725ab15f52746f4312b5ae24902844ecc06eb0b0c1ee76c06db6e23c02549272",
+      "off_graph_median_ms": 0.0013000000035390258,
+      "on_graph_median_ms": 0.0012839999981224537,
+      "off_over_on": 1.0124610634267666
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "65041f85baef128f6f89e540c9abd865eb66c2b7bcfddd59f605338453910ecb",
+      "off_graph_median_ms": 0.0014269999810494483,
+      "on_graph_median_ms": 0.0013409999664872885,
+      "off_over_on": 1.0641312578011723
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "d520169e379b98f70f9d58778f863c6c0a84726b1bce1caad3497916eb10ef9b",
+      "off_graph_median_ms": 0.004198999842628837,
+      "on_graph_median_ms": 0.00417700014077127,
+      "off_over_on": 1.0052668664391053
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "0217700aa9ce5c51c8da4392f8840c2e00c92d690d0af6d43c2c299658f0585f",
+      "off_graph_median_ms": 0.001711999997496605,
+      "on_graph_median_ms": 0.0016900000046007335,
+      "off_over_on": 1.013017747240225
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "b343440c19ea1b2c8e6e11920c0a073b173e069d6afc4098882744c65b023257",
+      "off_graph_median_ms": 0.002203000010922551,
+      "on_graph_median_ms": 0.0012289999867789447,
+      "off_over_on": 1.7925142673893257
+    },
+    {
+      "run": "bfloat16_rep02",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "8ef40a61050b2869db72f2c636fc5829015f3470ae3c872aa0abe5e8ccc6fd4c",
+      "off_graph_median_ms": 0.0014220000011846423,
+      "on_graph_median_ms": 0.0014319999609142542,
+      "off_over_on": 0.9930167877077123
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "725ab15f52746f4312b5ae24902844ecc06eb0b0c1ee76c06db6e23c02549272",
+      "off_graph_median_ms": 0.0013080000062473118,
+      "on_graph_median_ms": 0.0013039999757893384,
+      "off_over_on": 1.0030675080768712
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          32,
+          1024
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "65041f85baef128f6f89e540c9abd865eb66c2b7bcfddd59f605338453910ecb",
+      "off_graph_median_ms": 0.0013050000416114926,
+      "on_graph_median_ms": 0.0013380000018514693,
+      "off_over_on": 0.9753363526200952
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "d520169e379b98f70f9d58778f863c6c0a84726b1bce1caad3497916eb10ef9b",
+      "off_graph_median_ms": 0.0016609999584034085,
+      "on_graph_median_ms": 0.004153999965637922,
+      "off_over_on": 0.3998555541991517
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          128,
+          2048
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "0217700aa9ce5c51c8da4392f8840c2e00c92d690d0af6d43c2c299658f0585f",
+      "off_graph_median_ms": 0.001762000028975308,
+      "on_graph_median_ms": 0.001749000046402216,
+      "off_over_on": 1.0074328085924489
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "triton",
+      "same_source_options_grid": true,
+      "source_sha256": "b343440c19ea1b2c8e6e11920c0a073b173e069d6afc4098882744c65b023257",
+      "off_graph_median_ms": 0.0024939998984336853,
+      "on_graph_median_ms": 0.0029230000218376517,
+      "off_over_on": 0.8532329386934935
+    },
+    {
+      "run": "bfloat16_rep03",
+      "case": {
+        "name": "rms_norm",
+        "dtype": "bfloat16",
+        "dimensions": [
+          37,
+          257
+        ]
+      },
+      "backend": "tilelang",
+      "same_source_options_grid": true,
+      "source_sha256": "8ef40a61050b2869db72f2c636fc5829015f3470ae3c872aa0abe5e8ccc6fd4c",
+      "off_graph_median_ms": 0.0014560000272467732,
+      "on_graph_median_ms": 0.0014730000402778387,
+      "off_over_on": 0.9884589188280952
+    }
+  ],
+  "equal_controls": 36,
+  "ratio_min": 0.3998555541991517,
+  "ratio_max": 1.7925142673893257,
+  "interpretation": "Same generated source/options/grid still shows substantial timing variability. Do not attribute RMSNorm off/on differences to fusion, and do not treat small observed speedups as statistically established. No clocks/counter cause has been proven."
+}

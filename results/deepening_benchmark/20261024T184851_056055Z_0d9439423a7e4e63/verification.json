@@ -1,0 +1,4675 @@
+{
+  "schema_version": 3,
+  "cohort_id": "20261024T184851_056055Z_0d9439423a7e4e63",
+  "mode": "schedule",
+  "profile": "extended",
+  "completed": false,
+  "integrity_passed": true,
+  "execution_passed": false,
+  "quality_passed": false,
+  "performance_claim_allowed": false,
+  "worker_count": 1,
+  "workers": [
+    {
+      "run": 1,
+      "completed": false,
+      "integrity_passed": true,
+      "execution_passed": false,
+      "quality_passed": false,
+      "performance_claim_allowed": false
+    }
+  ],
+  "groups": [
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_fp16",
+      "group_id": "gemm_128_512_512_fp16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_128_512_512_bf16",
+      "group_id": "gemm_128_512_512_bf16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_fp16",
+      "group_id": "gemm_64_1024_2048_fp16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_64_1024_2048_bf16",
+      "group_id": "gemm_64_1024_2048_bf16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_fp16",
+      "group_id": "gemm_96_768_1536_fp16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_96_768_1536_bf16",
+      "group_id": "gemm_96_768_1536_bf16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_fp16",
+      "group_id": "gemm_37_257_193_fp16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:legacy_vs_balanced",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:legacy_vs_wide",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:legacy_vs_deep",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "gemm_37_257_193_bf16",
+      "group_id": "gemm_37_257_193_bf16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:triton:eager_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:triton:inductor_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:tilelang:eager_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_fp16",
+      "group_id": "ffn_128_2048_8192_fp16:tilelang:inductor_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:triton:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:triton:eager_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:triton:inductor_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:tilelang:legacy_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:tilelang:eager_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "ffn_128_2048_8192_bf16",
+      "group_id": "ffn_128_2048_8192_bf16:tilelang:inductor_vs_shape",
+      "kind": "comparisons",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 441,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": null,
+          "median_ratio": null,
+          "execution_passed": false,
+          "quality_passed": false,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 0,
+        "median_ratio": null,
+        "min_ratio": null,
+        "max_ratio": null
+      },
+      "performance_claim_allowed": false
+    }
+  ],
+  "counts": {
+    "methods": 92,
+    "controls": 0,
+    "comparisons": 0,
+    "raw_windows": 0,
+    "partial_measurements": 0,
+    "capture_pilot_windows": 866
+  },
+  "audit_claim": "offline consistency only; not GPU replication or statistical significance",
+  "source_files_verified": 39,
+  "artifact_files_verified": 1728
+}

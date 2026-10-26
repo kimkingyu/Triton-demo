@@ -1,0 +1,9 @@
+{
+  "scope": "original kernel/test source and original lock preservation; JUnit testcase identity continuity",
+  "checked_source_files": 20,
+  "changed_files": [],
+  "baseline_junit_records": 654,
+  "current_original_environment_junit_records": 844,
+  "missing_original_case_ids": [],
+  "passed": true
+}

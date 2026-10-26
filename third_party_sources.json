@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-10-22",
+  "scope": "Attribution and dependency/reference provenance, not a claim of upstream contribution or benchmark superiority",
+  "projects": [
+    {
+      "repository": "triton-lang/triton",
+      "url": "https://github.com/triton-lang/triton",
+      "installed_version": "3.8.0",
+      "reference_commit": "f7bec9df62b3fcc06da6b033da44e1596b628fae",
+      "reference_commit_basis": "Reading revision already recorded in the learning manual; not asserted to be the installed wheel's exact source revision",
+      "usage": "Official tutorials informed the educational kernels and Triton code-generation patterns; testing.do_bench_cudagraph informed batched CUDA Graph measurement. Generic tiling, softmax and attention algorithms are not claimed as local inventions.",
+      "reference_files": [
+        "python/tutorials/01-vector-add.py",
+        "python/tutorials/02-fused-softmax.py",
+        "python/tutorials/03-matrix-multiplication.py",
+        "python/tutorials/06-fused-attention.py",
+        "python/triton/testing.py"
+      ],
+      "local_files": [
+        "kernel_lab/vector_add.py",
+        "kernel_lab/softmax.py",
+        "kernel_lab/matmul.py",
+        "kernel_lab/attention_triton.py",
+        "kernel_lab/measurement.py",
+        "kernel_lab/paired_measurement.py",
+        "tensor_compiler/codegen.py"
+      ],
+      "license_file": "LICENSE",
+      "retained_notice": "third_party/notices/triton-LICENSE.txt",
+      "upstream_license_sha256": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946",
+      "additional_credits": "The fused-attention tutorial credits the OpenAI kernel team, Tri Dao's FlashAttention work, and Rabe and Staats; this project does not claim authorship of those algorithms.",
+      "original_contribution_boundary": "The restricted FX/TCG graph semantics, independent MLIR passes, schedule-driven emission, guards, cache integration and project-specific tests are local work. Triton itself, upstream examples and generic tiling/attention/benchmarking techniques remain upstream work. This notice does not select a license for locally authored code."
+    },
+    {
+      "repository": "tile-ai/tilelang",
+      "url": "https://github.com/tile-ai/tilelang",
+      "version": "v0.1.15",
+      "commit": "a35f8ddf45eba16c21211ec8822d56ce5363036f",
+      "usage": "Installed optional compiler/runtime; documented shared-memory GEMM and norm programming patterns were studied and adapted into schedule-driven source generation",
+      "reference_files": ["examples/gemm/example_gemm.py", "examples/norm/rms_norm.py", "tilelang/jit/__init__.py"],
+      "local_files": ["tensor_compiler/tilelang_codegen.py", "tools/tilelang_smoke.py", "tools/setup_tilelang_environment.py"],
+      "license_file": "LICENSE",
+      "retained_notice": "third_party/notices/tilelang-LICENSE.txt",
+      "original_contribution_boundary": "FX/TCG graph contracts, schedule-driven source emission, backend execution adapters, cache identities, and project-specific validation are local implementation; TileLang/TVM and generic tiling/pipelining are upstream work"
+    },
+    {
+      "repository": "linkedin/Liger-Kernel",
+      "url": "https://github.com/linkedin/Liger-Kernel",
+      "version": "v0.8.5",
+      "commit": "1ab779ff0990d205e6003fa34c7618f0e8c50337",
+      "usage": "Installed forward-only external RMSNorm/SwiGLU benchmark reference; casting mode and numeric outputs checked before timing; no training or full-model speedup claim",
+      "reference_files": ["src/liger_kernel/ops/rms_norm.py", "src/liger_kernel/ops/swiglu.py"],
+      "local_files": ["tools/dual_backend_benchmark.py", "tests/test_compiler_norm_gpu.py"],
+      "license_file": "LICENSE",
+      "retained_notice": "third_party/notices/Liger-Kernel-LICENSE.txt",
+      "original_contribution_boundary": "Liger kernels are called as named external baselines, not presented as locally authored kernels"
+    },
+    {
+      "repository": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "reference_commit": "c722f3a5368a9eed2b90c1a14b8eaf17acba3e93",
+      "usage": "Future design reference only; not installed, not integrated, and not a measured baseline in this release",
+      "reference_files": ["docs/design/paged_attention.md", "docs/design/attention_backends.md"],
+      "warning": "The official paged_attention document is marked historical and does not describe the current implementation. A future adapter must inspect a fixed version's actual cache layout and kernel contract.",
+      "original_contribution_boundary": "No PagedAttention or vLLM integration is claimed by this implementation"
+    }
+  ]
+}

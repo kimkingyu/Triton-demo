@@ -1,0 +1,53 @@
+{
+  "python": "/mnt/e/kimkingyu\u7684\u5f00\u6e90/triton/.venv-wsl-tilelang/bin/python",
+  "tests": {
+    "add_float32": {
+      "passed": true,
+      "explicit_output": true,
+      "nondefault_stream": true,
+      "graph_capture_replay": true,
+      "graph_changed_input_verified": true,
+      "cuda_source_bytes": 1126
+    },
+    "gemm_float16": {
+      "passed": true,
+      "explicit_output": true,
+      "nondefault_stream": true,
+      "graph_capture_replay": true,
+      "graph_changed_input_verified": true,
+      "cuda_source_bytes": 6951
+    },
+    "gemm_bfloat16": {
+      "passed": true,
+      "explicit_output": true,
+      "nondefault_stream": true,
+      "graph_capture_replay": true,
+      "graph_changed_input_verified": true,
+      "cuda_source_bytes": 7067
+    }
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "triton": "3.8.0",
+    "tilelang": "0.1.15",
+    "nvidia-cuda-nvcc": "13.0.88",
+    "nvidia-cuda-cccl": "13.0.85",
+    "torch_runtime": "2.14.1+cu130",
+    "triton_runtime": "3.8.0",
+    "tilelang_runtime": "0.1.15",
+    "cuda_runtime": "13.0",
+    "nvcc": {
+      "path": "/mnt/e/kimkingyu\u7684\u5f00\u6e90/triton/.venv-wsl-tilelang/lib/python3.12/site-packages/nvidia/cu13/bin/nvcc",
+      "version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0"
+    }
+  },
+  "passed": true,
+  "scope": "correctness and real launches only; no performance measurement",
+  "device": {
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "capability": [
+      12,
+      0
+    ]
+  }
+}

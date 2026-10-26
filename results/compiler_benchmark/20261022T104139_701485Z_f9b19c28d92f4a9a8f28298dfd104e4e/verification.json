@@ -1,0 +1,21 @@
+{
+  "scope": "Offline arithmetic/compiled-artifact audit, not another GPU measurement or hardware counter collection",
+  "cohort_id": "20261022T104139_701485Z_f9b19c28d92f4a9a8f28298dfd104e4e",
+  "valid_processes": 3,
+  "method_rows": 120,
+  "raw_samples": 7200,
+  "compiled_files_verified": 972,
+  "compiler_ir_files_verified": 600,
+  "method_groups": 40,
+  "paired_ratio_groups": 30,
+  "input_bytes_equal": true,
+  "original_regression_cases_preserved": 372,
+  "junit_counts_including_subtests": {
+    "tests": 671,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "auditor_sha256": "df6624fec5c3535c1628954f97a6236c6bd98ed16ba82e8ffeb075a9d4eba987",
+  "passed": true
+}

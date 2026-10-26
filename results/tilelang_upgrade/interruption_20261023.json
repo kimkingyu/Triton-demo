@@ -1,0 +1,26 @@
+{
+  "scope": "Observed host lifecycle interruption; does not certify an incomplete benchmark cohort",
+  "affected_cohort": "results/dual_backend_benchmark/20261022T202329_334110Z_9edcf2949cbd46869bd896234e5c9aed",
+  "background_process_exit_code": 4,
+  "windows_events": [
+    {"provider": "Microsoft-Windows-Kernel-General", "id": 13, "time_utc": "2026-10-22T22:12:58.5582038Z", "meaning": "operating system shutdown"},
+    {"provider": "Microsoft-Windows-Kernel-General", "id": 12, "time_utc": "2026-10-23T09:44:11.0255514Z", "meaning": "operating system startup"}
+  ],
+  "last_partial_worker_file_modified_utc": "2026-10-22T22:12:05.149283Z",
+  "completed_workers": ["float16_rep01"],
+  "interrupted_worker": "float16_rep02",
+  "interrupted_worker_cases_present": 15,
+  "cohort_satisfies_three_processes_per_dtype": false,
+  "observed_numeric_failure_before_interruption": false,
+  "original_protocol_and_worker_files_rewritten": false,
+  "restart_preflight": {
+    "frozen_source_hashes_match": true,
+    "torch": "2.14.1+cu130",
+    "triton": "3.8.0",
+    "tilelang": "0.1.15",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "compute_capability": [12, 0],
+    "cuda_add_check_passed": true
+  },
+  "recovery": "Preserve the interrupted cohort and launch a separate newly preregistered full cohort; do not count partial repetitions as complete"
+}

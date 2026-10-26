@@ -1,0 +1,21 @@
+{
+  "scope": "final candidate and unchanged original dependency environments; CUDA probe retained in parent",
+  "cuda_probe_passed": true,
+  "runs": [
+    {
+      "environment": "candidate",
+      "python": "/mnt/e/kimkingyu\u7684\u5f00\u6e90/triton/.venv-wsl-tilelang/bin/python",
+      "returncode": 0,
+      "log": "results/deepening_upgrade/regression_candidate_20261024T191730_384603Z.log",
+      "xml": "results/deepening_upgrade/regression_candidate_20261024T191730_384603Z.xml"
+    },
+    {
+      "environment": "original",
+      "python": "/mnt/e/kimkingyu\u7684\u5f00\u6e90/triton/.venv-wsl/bin/python",
+      "returncode": 0,
+      "log": "results/deepening_upgrade/regression_original_20261024T191730_384603Z.log",
+      "xml": "results/deepening_upgrade/regression_original_20261024T191730_384603Z.xml"
+    }
+  ],
+  "passed": true
+}

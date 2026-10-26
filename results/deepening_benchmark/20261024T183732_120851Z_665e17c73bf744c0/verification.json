@@ -1,0 +1,691 @@
+{
+  "schema_version": 3,
+  "cohort_id": "20261024T183732_120851Z_665e17c73bf744c0",
+  "mode": "stability",
+  "profile": "extended",
+  "completed": true,
+  "integrity_passed": true,
+  "execution_passed": true,
+  "quality_passed": true,
+  "performance_claim_allowed": true,
+  "worker_count": 3,
+  "workers": [
+    {
+      "run": 1,
+      "completed": true,
+      "integrity_passed": true,
+      "execution_passed": true,
+      "quality_passed": true,
+      "performance_claim_allowed": true
+    },
+    {
+      "run": 2,
+      "completed": true,
+      "integrity_passed": true,
+      "execution_passed": true,
+      "quality_passed": true,
+      "performance_claim_allowed": true
+    },
+    {
+      "run": 3,
+      "completed": true,
+      "integrity_passed": true,
+      "execution_passed": true,
+      "quality_passed": true,
+      "performance_claim_allowed": true
+    }
+  ],
+  "groups": [
+    {
+      "case_id": "rmsnorm_32_1024_fp16",
+      "group_id": "rmsnorm_32_1024_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9861101022354933,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9960162969903501,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9983454968475632,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.9960162969903501,
+        "min_ratio": 0.9861101022354933,
+        "max_ratio": 0.9983454968475632
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_fp16",
+      "group_id": "rmsnorm_32_1024_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0096486615044324,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9870528548135125,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.026839149608867,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0096486615044324,
+        "min_ratio": 0.9870528548135125,
+        "max_ratio": 1.026839149608867
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_fp16",
+      "group_id": "rmsnorm_32_1024_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9910189812475699,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9919274919493803,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0075568272243325,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.9919274919493803,
+        "min_ratio": 0.9910189812475699,
+        "max_ratio": 1.0075568272243325
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_fp16",
+      "group_id": "rmsnorm_32_1024_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.012448845409465,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9861812401667123,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0223134292217637,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.012448845409465,
+        "min_ratio": 0.9861812401667123,
+        "max_ratio": 1.0223134292217637
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_bf16",
+      "group_id": "rmsnorm_32_1024_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0071091673171666,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9786225173537583,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9960903097006731,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.9960903097006731,
+        "min_ratio": 0.9786225173537583,
+        "max_ratio": 1.0071091673171666
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_bf16",
+      "group_id": "rmsnorm_32_1024_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9901810930057713,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9789411444571174,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9758063519922378,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.9789411444571174,
+        "min_ratio": 0.9758063519922378,
+        "max_ratio": 0.9901810930057713
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_bf16",
+      "group_id": "rmsnorm_32_1024_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0007821228975105,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9726559817886693,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0184457987144144,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0007821228975105,
+        "min_ratio": 0.9726559817886693,
+        "max_ratio": 1.0184457987144144
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_32_1024_bf16",
+      "group_id": "rmsnorm_32_1024_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0230445818561416,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0024538611183118,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9901672080902896,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0024538611183118,
+        "min_ratio": 0.9901672080902896,
+        "max_ratio": 1.0230445818561416
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_fp16",
+      "group_id": "rmsnorm_37_257_fp16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.005838327843215,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0127189885127805,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0307538210619795,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0127189885127805,
+        "min_ratio": 1.005838327843215,
+        "max_ratio": 1.0307538210619795
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_fp16",
+      "group_id": "rmsnorm_37_257_fp16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9644456471666598,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 0.9997045075376985,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.967282096245424,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.967282096245424,
+        "min_ratio": 0.9644456471666598,
+        "max_ratio": 0.9997045075376985
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_fp16",
+      "group_id": "rmsnorm_37_257_fp16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.017203157322324,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0024218636797129,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0185998474071503,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.017203157322324,
+        "min_ratio": 1.0024218636797129,
+        "max_ratio": 1.0185998474071503
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_fp16",
+      "group_id": "rmsnorm_37_257_fp16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9806436370304026,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0126854239345033,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0158164919398875,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0126854239345033,
+        "min_ratio": 0.9806436370304026,
+        "max_ratio": 1.0158164919398875
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_bf16",
+      "group_id": "rmsnorm_37_257_bf16:triton:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0159264755173767,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0322126670784915,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9839082334379069,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0159264755173767,
+        "min_ratio": 0.9839082334379069,
+        "max_ratio": 1.0322126670784915
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_bf16",
+      "group_id": "rmsnorm_37_257_bf16:triton:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.9868558379796393,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0099435200545372,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 1.0163309036493184,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0099435200545372,
+        "min_ratio": 0.9868558379796393,
+        "max_ratio": 1.0163309036493184
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_bf16",
+      "group_id": "rmsnorm_37_257_bf16:tilelang:aa:same_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 1.0239667701741153,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.0282891433556258,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9988951793921642,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 1.0239667701741153,
+        "min_ratio": 0.9988951793921642,
+        "max_ratio": 1.0282891433556258
+      },
+      "performance_claim_allowed": false
+    },
+    {
+      "case_id": "rmsnorm_37_257_bf16",
+      "group_id": "rmsnorm_37_257_bf16:tilelang:aa:separate_graph",
+      "kind": "controls",
+      "processes": [
+        {
+          "run": 1,
+          "pid": 412,
+          "median_ratio": 0.961838965781642,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 2,
+          "pid": 465,
+          "median_ratio": 1.003761469823848,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        },
+        {
+          "run": 3,
+          "pid": 520,
+          "median_ratio": 0.9819115005747103,
+          "execution_passed": true,
+          "quality_passed": true,
+          "performance_claim_allowed": false
+        }
+      ],
+      "statistics": {
+        "aggregation_unit": "process",
+        "ratio_direction": "A/B",
+        "n_processes": 3,
+        "median_ratio": 0.9819115005747103,
+        "min_ratio": 0.961838965781642,
+        "max_ratio": 1.003761469823848
+      },
+      "performance_claim_allowed": false
+    }
+  ],
+  "counts": {
+    "methods": 24,
+    "controls": 48,
+    "comparisons": 0,
+    "raw_windows": 10804,
+    "partial_measurements": 0,
+    "capture_pilot_windows": 240
+  },
+  "audit_claim": "offline consistency only; not GPU replication or statistical significance",
+  "source_files_verified": 39,
+  "artifact_files_verified": 408
+}

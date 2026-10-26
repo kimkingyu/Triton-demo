@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "cohort_id": "20261023T150535_137244Z_42569bff454446bb84efff585c9885ef",
+  "suite": "dual-stages",
+  "passed": true,
+  "valid_processes": 6,
+  "frozen_files_verified": 27,
+  "artifact_files_verified": 1488,
+  "raw_samples_verified": 8640,
+  "auditor_sha256": "92a860d9c4c67384f314947bddc3af2e1d406477b744ee9ef13cb7db121c66e9",
+  "scope": "Read-only frozen-snapshot/raw-sample/artifact integrity audit, not GPU replication; dependency inventory hashes are recorded, not reinstalled; no current-tree equality requirement"
+}

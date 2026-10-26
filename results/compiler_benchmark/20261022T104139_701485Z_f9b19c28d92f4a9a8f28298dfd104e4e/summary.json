@@ -1,0 +1,2140 @@
+{
+  "passed": true,
+  "expected_processes": 3,
+  "valid_reports": 3,
+  "scope": "Statistics over fresh-process medians/within-process ratios, never pooled replay samples; not independent machine trials",
+  "methods": [
+    {
+      "case_index": 0,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0031510000117123127,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0031629999866709113,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.003203999949619174,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0031629999866709113,
+        "min": 0.0031510000117123127,
+        "max": 0.003203999949619174
+      }
+    },
+    {
+      "case_index": 0,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.002833999926224351,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.002830999903380871,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.002898000064305961,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.002833999926224351,
+        "min": 0.002830999903380871,
+        "max": 0.002898000064305961
+      }
+    },
+    {
+      "case_index": 0,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.001471000025048852,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.001446999958716333,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0015319999656639993,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.001471000025048852,
+        "min": 0.001446999958716333,
+        "max": 0.0015319999656639993
+      }
+    },
+    {
+      "case_index": 0,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.001303000026382506,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0013040000339969993,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0013560000224970281,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0013040000339969993,
+        "min": 0.001303000026382506,
+        "max": 0.0013560000224970281
+      }
+    },
+    {
+      "case_index": 1,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0065460000187158585,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.006538999965414405,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.006580999819561839,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0065460000187158585,
+        "min": 0.006538999965414405,
+        "max": 0.006580999819561839
+      }
+    },
+    {
+      "case_index": 1,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.004993999842554331,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.004961000056937337,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.005009999964386225,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.004993999842554331,
+        "min": 0.004961000056937337,
+        "max": 0.005009999964386225
+      }
+    },
+    {
+      "case_index": 1,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014380000066012144,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0014889999874867499,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0014390000142157078,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0014390000142157078,
+        "min": 0.0014380000066012144,
+        "max": 0.0014889999874867499
+      }
+    },
+    {
+      "case_index": 1,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014380000066012144,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.001449999981559813,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0014380000066012144,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0014380000066012144,
+        "min": 0.0014380000066012144,
+        "max": 0.001449999981559813
+      }
+    },
+    {
+      "case_index": 2,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.003350999904796481,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0034080001059919596,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.003379999892786145,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.003379999892786145,
+        "min": 0.003350999904796481,
+        "max": 0.0034080001059919596
+      }
+    },
+    {
+      "case_index": 2,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.002693000016734004,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0027620000764727592,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.002945000072941184,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0027620000764727592,
+        "min": 0.002693000016734004,
+        "max": 0.002945000072941184
+      }
+    },
+    {
+      "case_index": 2,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0013129999861121178,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0013500000350177288,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0019339999998919666,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0013500000350177288,
+        "min": 0.0013129999861121178,
+        "max": 0.0019339999998919666
+      }
+    },
+    {
+      "case_index": 2,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014540000120177865,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0012599999899975955,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0012579999747686088,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0012599999899975955,
+        "min": 0.0012579999747686088,
+        "max": 0.0014540000120177865
+      }
+    },
+    {
+      "case_index": 3,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.007262999890372157,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.007290000095963478,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.007319999858736992,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.007290000095963478,
+        "min": 0.007262999890372157,
+        "max": 0.007319999858736992
+      }
+    },
+    {
+      "case_index": 3,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.004910000134259462,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0049329998437315226,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0050940001383423805,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0049329998437315226,
+        "min": 0.004910000134259462,
+        "max": 0.0050940001383423805
+      }
+    },
+    {
+      "case_index": 3,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014270000392571092,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.00133200001437217,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0019910000264644623,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0014270000392571092,
+        "min": 0.00133200001437217,
+        "max": 0.0019910000264644623
+      }
+    },
+    {
+      "case_index": 3,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.001378999964799732,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0013500000350177288,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.001449999981559813,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.001378999964799732,
+        "min": 0.0013500000350177288,
+        "max": 0.001449999981559813
+      }
+    },
+    {
+      "case_index": 4,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.003309000050649047,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0032790000550448895,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.003346000099554658,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.003309000050649047,
+        "min": 0.0032790000550448895,
+        "max": 0.003346000099554658
+      }
+    },
+    {
+      "case_index": 4,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0029609999619424343,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0027080000145360827,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0027540000155568123,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0027540000155568123,
+        "min": 0.0027080000145360827,
+        "max": 0.0029609999619424343
+      }
+    },
+    {
+      "case_index": 4,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0027599999448284507,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.001277000003028661,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.001352999999653548,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.001352999999653548,
+        "min": 0.001277000003028661,
+        "max": 0.0027599999448284507
+      }
+    },
+    {
+      "case_index": 4,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0023740000324323773,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0011409999569877982,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0012100000167265534,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0012100000167265534,
+        "min": 0.0011409999569877982,
+        "max": 0.0023740000324323773
+      }
+    },
+    {
+      "case_index": 5,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.007317999843508005,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.007353000110015273,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.00736700021661818,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.007353000110015273,
+        "min": 0.007317999843508005,
+        "max": 0.00736700021661818
+      }
+    },
+    {
+      "case_index": 5,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.004954000003635883,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0050409999676048756,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0049959998577833176,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0049959998577833176,
+        "min": 0.004954000003635883,
+        "max": 0.0050409999676048756
+      }
+    },
+    {
+      "case_index": 5,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014729999820701778,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0013899999903514981,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.001951000012923032,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0014729999820701778,
+        "min": 0.0013899999903514981,
+        "max": 0.001951000012923032
+      }
+    },
+    {
+      "case_index": 5,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0014139999984763563,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0014119999832473695,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0013559999642893672,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0014119999832473695,
+        "min": 0.0013559999642893672,
+        "max": 0.0014139999984763563
+      }
+    },
+    {
+      "case_index": 6,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.004020999884232879,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.004004999995231628,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.004028999945148826,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.004020999884232879,
+        "min": 0.004004999995231628,
+        "max": 0.004028999945148826
+      }
+    },
+    {
+      "case_index": 6,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0032730000093579292,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0034179999493062496,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0032550001051276922,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0032730000093579292,
+        "min": 0.0032550001051276922,
+        "max": 0.0034179999493062496
+      }
+    },
+    {
+      "case_index": 6,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.002044999971985817,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0037640000227838755,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.001961000030860305,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.002044999971985817,
+        "min": 0.001961000030860305,
+        "max": 0.0037640000227838755
+      }
+    },
+    {
+      "case_index": 6,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.002563999965786934,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0030510000651702285,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.002609000075608492,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.002609000075608492,
+        "min": 0.002563999965786934,
+        "max": 0.0030510000651702285
+      }
+    },
+    {
+      "case_index": 7,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.007634999928995967,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.007646000012755394,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.007561999838799238,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.007634999928995967,
+        "min": 0.007561999838799238,
+        "max": 0.007646000012755394
+      }
+    },
+    {
+      "case_index": 7,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.006089999806135893,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.006122000049799681,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.006093999836593866,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.006093999836593866,
+        "min": 0.006089999806135893,
+        "max": 0.006122000049799681
+      }
+    },
+    {
+      "case_index": 7,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.003664999967440963,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.003657999914139509,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.003657999914139509,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.003657999914139509,
+        "min": 0.003657999914139509,
+        "max": 0.003664999967440963
+      }
+    },
+    {
+      "case_index": 7,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.004654000047594309,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.004670000169426203,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0046259998343884945,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.004654000047594309,
+        "min": 0.0046259998343884945,
+        "max": 0.004670000169426203
+      }
+    },
+    {
+      "case_index": 8,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.00408599991351366,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.004276999970898032,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.004154999973252416,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.004154999973252416,
+        "min": 0.00408599991351366,
+        "max": 0.004276999970898032
+      }
+    },
+    {
+      "case_index": 8,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0032470000442117453,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0035359999164938927,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.0033340000081807375,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0033340000081807375,
+        "min": 0.0032470000442117453,
+        "max": 0.0035359999164938927
+      }
+    },
+    {
+      "case_index": 8,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0020759999752044678,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.00445499992929399,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.002056000055745244,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0020759999752044678,
+        "min": 0.002056000055745244,
+        "max": 0.00445499992929399
+      }
+    },
+    {
+      "case_index": 8,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.002701000077649951,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.003123000031337142,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.002713999943807721,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.002713999943807721,
+        "min": 0.002701000077649951,
+        "max": 0.003123000031337142
+      }
+    },
+    {
+      "case_index": 9,
+      "method": "eager",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.008055999875068665,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.008049999829381704,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.00810900004580617,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.008055999875068665,
+        "min": 0.008049999829381704,
+        "max": 0.00810900004580617
+      }
+    },
+    {
+      "case_index": 9,
+      "method": "fusion_off",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.0061160000041127205,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.006110999966040254,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.006131000118330121,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0061160000041127205,
+        "min": 0.006110999966040254,
+        "max": 0.006131000118330121
+      }
+    },
+    {
+      "case_index": 9,
+      "method": "fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.003642000025138259,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.0036730000283569098,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.003733999910764396,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.0036730000283569098,
+        "min": 0.003642000025138259,
+        "max": 0.003733999910764396
+      }
+    },
+    {
+      "case_index": 9,
+      "method": "inductor",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "status": "measured",
+          "median_ms": 0.005032000131905079,
+          "error": null
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "status": "measured",
+          "median_ms": 0.005099000176414847,
+          "error": null
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "status": "measured",
+          "median_ms": 0.005078000016510487,
+          "error": null
+        }
+      ],
+      "statistics_ms": {
+        "n_processes": 3,
+        "median": 0.005078000016510487,
+        "min": 0.005032000131905079,
+        "max": 0.005099000176414847
+      }
+    }
+  ],
+  "paired_ratios": [
+    {
+      "case_index": 0,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 2.142080189024924
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.1859019190829017
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.091383825997996
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.142080189024924,
+        "min": 2.091383825997996,
+        "max": 2.1859019190829017
+      }
+    },
+    {
+      "case_index": 0,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.9265804744838353
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.956461633829151
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.8916449929879144
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.9265804744838353,
+        "min": 1.8916449929879144,
+        "max": 1.956461633829151
+      }
+    },
+    {
+      "case_index": 0,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 0.8857919810975076
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.9011748937116818
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.8851175279950549
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.8857919810975076,
+        "min": 0.8851175279950549,
+        "max": 0.9011748937116818
+      }
+    },
+    {
+      "case_index": 1,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 4.552155764023715
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 4.391537958607668
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 4.573314631375215
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 4.552155764023715,
+        "min": 4.391537958607668,
+        "max": 4.573314631375215
+      }
+    },
+    {
+      "case_index": 1,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 3.472878873177408
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 3.3317663523361736
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 3.4815843744913404
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 3.472878873177408,
+        "min": 3.3317663523361736,
+        "max": 3.4815843744913404
+      }
+    },
+    {
+      "case_index": 1,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.0
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.9738079205811384
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.9993050676826863
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.9993050676826863,
+        "min": 0.9738079205811384,
+        "max": 1.0
+      }
+    },
+    {
+      "case_index": 2,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 2.5521705561620145
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.524444457475295
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.747673160793667
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.524444457475295,
+        "min": 1.747673160793667,
+        "max": 2.5521705561620145
+      }
+    },
+    {
+      "case_index": 2,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 2.0510282141800777
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.045925929503022
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.522750813394877
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.045925929503022,
+        "min": 1.522750813394877,
+        "max": 2.0510282141800777
+      }
+    },
+    {
+      "case_index": 2,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.107387682709106
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.9333333017143579
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.6504653437636405
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.9333333017143579,
+        "min": 0.6504653437636405,
+        "max": 1.107387682709106
+      }
+    },
+    {
+      "case_index": 3,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 5.089698451692579
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 5.4729729859647
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 3.6765443302055365
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 5.089698451692579,
+        "min": 3.6765443302055365,
+        "max": 5.4729729859647
+      }
+    },
+    {
+      "case_index": 3,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 3.4407848627779924
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 3.7034532961748217
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.5585133453705176
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 3.4407848627779924,
+        "min": 2.5585133453705176,
+        "max": 3.7034532961748217
+      }
+    },
+    {
+      "case_index": 3,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 0.966362948047033
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.0135135288673724
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.7282772286721988
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.966362948047033,
+        "min": 0.7282772286721988,
+        "max": 1.0135135288673724
+      }
+    },
+    {
+      "case_index": 4,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.198913085795268
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.5677369203352267
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.473022986261228
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.473022986261228,
+        "min": 1.198913085795268,
+        "max": 2.5677369203352267
+      }
+    },
+    {
+      "case_index": 4,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.0728260946130117
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.120595151224369
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.0354767304227694
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.0354767304227694,
+        "min": 1.0728260946130117,
+        "max": 2.120595151224369
+      }
+    },
+    {
+      "case_index": 4,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 0.8601449564811258
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.8935003557413379
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.8943089556809968
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.8935003557413379,
+        "min": 0.8601449564811258,
+        "max": 0.8943089556809968
+      }
+    },
+    {
+      "case_index": 5,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 4.968092282813997
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 5.289928173420975
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 3.7760123874016664
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 4.968092282813997,
+        "min": 3.7760123874016664,
+        "max": 5.289928173420975
+      }
+    },
+    {
+      "case_index": 5,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 3.3632043882807467
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 3.6266187069038223
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.560737993178277
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 3.3632043882807467,
+        "min": 2.560737993178277,
+        "max": 3.6266187069038223
+      }
+    },
+    {
+      "case_index": 5,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 0.9599456997203069
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.015827333128476
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 0.6950281677639651
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 0.9599456997203069,
+        "min": 0.6950281677639651,
+        "max": 1.015827333128476
+      }
+    },
+    {
+      "case_index": 6,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.9662591390298396
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.064027622473155
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.0545639376564795
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.9662591390298396,
+        "min": 1.064027622473155,
+        "max": 2.0545639376564795
+      }
+    },
+    {
+      "case_index": 6,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.600489024055903
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.9080764953817078
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.6598674420722472
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.600489024055903,
+        "min": 0.9080764953817078,
+        "max": 1.6598674420722472
+      }
+    },
+    {
+      "case_index": 6,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.253789731496738
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.8105738700059018
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.3304436688172334
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.253789731496738,
+        "min": 0.8105738700059018,
+        "max": 1.3304436688172334
+      }
+    },
+    {
+      "case_index": 7,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 2.083219644426628
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.0902132838223433
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.067249867767722
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.083219644426628,
+        "min": 2.067249867767722,
+        "max": 2.0902132838223433
+      }
+    },
+    {
+      "case_index": 7,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.6616643547716465
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.6735921797416968
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.6659376652903477
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.6659376652903477,
+        "min": 1.6616643547716465,
+        "max": 1.6735921797416968
+      }
+    },
+    {
+      "case_index": 7,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.2698499560544068
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.2766539855222363
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.2646254628129736
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.2698499560544068,
+        "min": 1.2646254628129736,
+        "max": 1.2766539855222363
+      }
+    },
+    {
+      "case_index": 8,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.968208074333539
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.960044902082823
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.0209143290836833
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.968208074333539,
+        "min": 0.960044902082823,
+        "max": 2.0209143290836833
+      }
+    },
+    {
+      "case_index": 8,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.5640655505749437
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.7937149209010792
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.6215952907512219
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.5640655505749437,
+        "min": 0.7937149209010792,
+        "max": 1.6215952907512219
+      }
+    },
+    {
+      "case_index": 8,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.3010597831938442
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 0.7010101191700944
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.3200388473841602
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.3010597831938442,
+        "min": 0.7010101191700944,
+        "max": 1.3200388473841602
+      }
+    },
+    {
+      "case_index": 9,
+      "comparison": "eager/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 2.211971394690707
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 2.1916688721025723
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 2.171665838134998
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 2.1916688721025723,
+        "min": 2.171665838134998,
+        "max": 2.211971394690707
+      }
+    },
+    {
+      "case_index": 9,
+      "comparison": "fusion_off/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.6792970790494552
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.6637625697961036
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.6419390104042688
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.6637625697961036,
+        "min": 1.6419390104042688,
+        "max": 1.6792970790494552
+      }
+    },
+    {
+      "case_index": 9,
+      "comparison": "inductor/fusion_on",
+      "processes": [
+        {
+          "pid": 451,
+          "uuid": "d36cfee857f14a78939c21e03dc66ae2",
+          "value": 1.3816584561154834
+        },
+        {
+          "pid": 742,
+          "uuid": "0223b7bb725c40ecaef05b7c00738b02",
+          "value": 1.3882385344537687
+        },
+        {
+          "pid": 1212,
+          "uuid": "666006b938574cd7a0ac0e3181cbeac1",
+          "value": 1.3599357626848354
+        }
+      ],
+      "statistics": {
+        "n_processes": 3,
+        "median": 1.3816584561154834,
+        "min": 1.3599357626848354,
+        "max": 1.3882385344537687
+      }
+    }
+  ]
+}

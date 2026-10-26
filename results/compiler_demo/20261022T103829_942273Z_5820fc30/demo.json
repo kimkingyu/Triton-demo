@@ -1,0 +1,501 @@
+{
+  "scope": "Compiler capability/semantic/actual compilation artifact verification, not a latency benchmark",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.14.1+cu130",
+  "triton": "3.8.0",
+  "plan": [
+    {
+      "name": "residual",
+      "dtype": "float32",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "softmax",
+      "dtype": "float32",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "residual",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "softmax",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "residual",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "softmax",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        257
+      ]
+    },
+    {
+      "name": "matmul",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "name": "mlp",
+      "dtype": "float16",
+      "dimensions": [
+        64,
+        128,
+        128,
+        64
+      ]
+    },
+    {
+      "name": "matmul",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "name": "mlp",
+      "dtype": "bfloat16",
+      "dimensions": [
+        64,
+        128,
+        128,
+        64
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "residual",
+      "dtype": "float32",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2027,
+      "tolerance": {
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 3,
+          "actual_host_dispatch_count": 3,
+          "logical_materialized_bytes": 394752,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/00_residual_float32/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 131584,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/00_residual_float32/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "softmax",
+      "dtype": "float32",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2028,
+      "tolerance": {
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 1.3969838619232178e-09,
+          "kernel_count": 5,
+          "actual_host_dispatch_count": 5,
+          "logical_materialized_bytes": 395776,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/01_softmax_float32/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 1.3969838619232178e-09,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 131584,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/01_softmax_float32/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "residual",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2029,
+      "tolerance": {
+        "rtol": 0.002,
+        "atol": 0.002
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 3,
+          "actual_host_dispatch_count": 3,
+          "logical_materialized_bytes": 197376,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/02_residual_float16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 65792,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/02_residual_float16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "softmax",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2030,
+      "tolerance": {
+        "rtol": 0.002,
+        "atol": 0.002
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 5,
+          "actual_host_dispatch_count": 5,
+          "logical_materialized_bytes": 197888,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/03_softmax_float16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 65792,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/03_softmax_float16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "residual",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2031,
+      "tolerance": {
+        "rtol": 0.02,
+        "atol": 0.02
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 3,
+          "actual_host_dispatch_count": 3,
+          "logical_materialized_bytes": 197376,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/04_residual_bfloat16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 65792,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/04_residual_bfloat16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "softmax",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        257
+      ],
+      "seed": 2032,
+      "tolerance": {
+        "rtol": 0.02,
+        "atol": 0.02
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 5,
+          "actual_host_dispatch_count": 5,
+          "logical_materialized_bytes": 197888,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/05_softmax_bfloat16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 65792,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/05_softmax_bfloat16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "matmul",
+      "dtype": "float16",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "seed": 2033,
+      "tolerance": {
+        "rtol": 0.002,
+        "atol": 0.002
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 3,
+          "actual_host_dispatch_count": 3,
+          "logical_materialized_bytes": 98304,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/06_matmul_float16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 32768,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/06_matmul_float16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "mlp",
+      "dtype": "float16",
+      "dimensions": [
+        64,
+        128,
+        128,
+        64
+      ],
+      "seed": 2034,
+      "tolerance": {
+        "rtol": 0.002,
+        "atol": 0.002
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 6,
+          "actual_host_dispatch_count": 6,
+          "logical_materialized_bytes": 73728,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/07_mlp_float16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 2,
+          "actual_host_dispatch_count": 2,
+          "logical_materialized_bytes": 24576,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/07_mlp_float16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 2,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "matmul",
+      "dtype": "bfloat16",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "seed": 2035,
+      "tolerance": {
+        "rtol": 0.02,
+        "atol": 0.02
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 3,
+          "actual_host_dispatch_count": 3,
+          "logical_materialized_bytes": 98304,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/08_matmul_bfloat16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 1,
+          "actual_host_dispatch_count": 1,
+          "logical_materialized_bytes": 32768,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/08_matmul_bfloat16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 1,
+        "eager_fallback": false
+      },
+      "passed": true
+    },
+    {
+      "name": "mlp",
+      "dtype": "bfloat16",
+      "dimensions": [
+        64,
+        128,
+        128,
+        64
+      ],
+      "seed": 2036,
+      "tolerance": {
+        "rtol": 0.02,
+        "atol": 0.02
+      },
+      "implementations": {
+        "fusion_off": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 6,
+          "actual_host_dispatch_count": 6,
+          "logical_materialized_bytes": 73728,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/09_mlp_bfloat16/fusion_off/compiled_artifacts.json"
+        },
+        "fusion_on": {
+          "correctness_passed": true,
+          "max_abs_error": 0.0,
+          "kernel_count": 2,
+          "actual_host_dispatch_count": 2,
+          "logical_materialized_bytes": 24576,
+          "artifact": "/mnt/e/my/triton-gpu-kernel-lab/results/compiler_demo/20261022T103829_942273Z_5820fc30/09_mlp_bfloat16/fusion_on/compiled_artifacts.json"
+        }
+      },
+      "torch_compile": {
+        "correctness_passed": true,
+        "backend_invocations": 1,
+        "kernel_count": 2,
+        "eager_fallback": false
+      },
+      "passed": true
+    }
+  ],
+  "completed": true,
+  "passed": true,
+  "source_sha256": {
+    "tensor_compiler/__init__.py": "79de69964aa4a90ab6df1514029a7752dbb4ca73f6250cc3c594d1df32cca23a",
+    "tensor_compiler/backend.py": "6ff618a17232b2c4f82a355a0db2ca0758e19e7a6688d3f3229c81cfbca6dcee",
+    "tensor_compiler/codegen.py": "9d34c9ef41af09284c9b4ecdf4bc779869ee3d05ffb638162a71026d92855518",
+    "tensor_compiler/compiler.py": "ad0c39fedca9eb9d4550ec5eea2a1ceee7c78cef6fc57dadc1b9523a8f8aa7ed",
+    "tensor_compiler/contract.py": "4ae3ca57caba6e657f579aa34aed2dfad351a42e7e2917cfb8d4b8920386831f",
+    "tensor_compiler/frontend.py": "7022306f5ab82bd2647db25e72cdf75a6d0ed8923e3342ab0a2b1732a4bf1ba7",
+    "tensor_compiler/interpreter.py": "d400ddc05c7ca1f94c320d4353b630157f7d505fd01bc9e5336b20cc61f166b3",
+    "tensor_compiler/mlir.py": "1dbd7d2eb02536549adabcea97459fec35478c15947443c0ba7e48a83732b0cf",
+    "tensor_compiler/runtime.py": "b7d76fad68aba0f84e5546ecd3ecde40da310976130e773fbcd09afe5ea310ca",
+    "tensor_compiler/toolchain.py": "da915735f110ca4ed3f87f7083dba5b581445fdd6774a69153b27319ddf8b3ed",
+    "tensor_compiler/workloads.py": "5760f2ed124a4ecf69ad960081e7a5d32a9d8e0dbb913170af19f5cac6042f6b",
+    "compiler/tcg.cpp": "d7e792230f0cccb64d7b85286a38de48ccdf464d717b82d5cc079018d53cac1b",
+    "compiler/TCGOps.td": "21d01af8a6be73b37e8a3f9c678f18adf9dc556a02382e9205d5303929b44495",
+    "compiler/CMakeLists.txt": "cd0e94335cd9407e32b4be434f77b05e63b45104bc5ea37afce780de31e7f3c8",
+    "tools/compiler_demo.py": "1d35d25a3a8b3786110bb94102f196a5944b04969dae77f5c2be8a5956f5b93c"
+  }
+}
