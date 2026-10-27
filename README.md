@@ -22,6 +22,7 @@ TCG MLIR 方言、验证器、DCE 与三类融合 Pass
 - GEMM epilogue、tiny MLP、RMSNorm、SwiGLU，以及权重显式传入的推理 FFN：
   `u = RMSNorm(x); y = x + (SiLU(u @ W_gate) * (u @ W_up)) @ W_down`。
 - [可复现测评](tools/dual_backend_benchmark.py) 与 [标准库离线审计](tools/dual_backend_audit.py)：冻结源码/依赖、每精度三个串行新进程、保留原始样本与退化。
+- [静态内存规划](tensor_compiler/memory_plan.py)：显式 `reuse_buffers=True`，仅复用一次调用内生命周期不重叠的内部临时缓冲区，保留可观察输出身份；[固定小图演示](tools/memory_planning_demo.py)区分逻辑物化、实际 runtime 分配和 allocator 峰值。
 
 ## 支持范围
 
@@ -119,6 +120,44 @@ print(program.compilation["gemm_plan"])
 
 上面的不规则形状示例会由 shape-v1 选择 legacy，这不是切换后端或 eager 回退。
 
+## 静态临时缓冲区复用（显式启用）
+
+[规划器](tensor_compiler/memory_plan.py) 在优化后的 unit 边界计算内部物化值的生命周期，再由 [运行时](tensor_compiler/runtime.py) 在**一次调用内**复用相同 shape/dtype/device 的 contiguous 缓冲区。默认 `reuse_buffers=False`；Triton 和 TileLang 使用同一规划规则，`make_backend(reuse_buffers=True)` 也可透传给 `torch.compile`。
+
+```python
+def chain(x):
+    a = x + 1.0
+    b = a * 0.5
+    c = torch.relu(b)
+    return c + 0.25
+
+x = torch.randn(3, 17, device="cuda", dtype=torch.float32)
+program = compile_program(chain, (x,), fusion=False, reuse_buffers=True)
+y = program(x)
+print(program.materialized_tensor_count)  # 4：逻辑物化值数量不变
+print(program.planned_allocation_count)   # 3：静态 slot 数量
+print(program.last_allocation_count)      # 3：本次 runtime torch.empty 次数
+print(program.memory_plan)                # 可独立读取的计划副本
+```
+
+- 只有 `旧值最后使用的 unit < 新值生产的 unit` 才能复用；同一 kernel 的输入和输出不能因此原地重叠，同一 unit 的多个输出也不共享 slot。
+- 输入与所有最终输出不入复用池。重复输出 ID 仍返回同一对象，不同输出及不同调用的输出保持独立；不在 program/cache 中保存临时 Tensor。
+- 缓存身份包含开关与 `static-buffer-v1` 版本；导出增加 `memory_plan.json`，加载及调用前检查 generated 参数绑定，不因不一致而静默回退。
+- `materialized_bytes` 仍是逻辑物化字节；`planned_allocation_bytes` 是 slot 字节之和，`last_allocation_count` 不是 `cudaMalloc` 次数。这些量都不是 DRAM 流量、总设备显存或端到端加速。
+- 不是跨调用内存池、通用别名分析、任意 shape 的 storage 重解释或并发服务。仅复用一个调用内的内部存储；诊断计数器仍不是线程安全接口。
+
+本轮固定 FP32、256×1024、fusion=False 小图中，两个后端都观察到 runtime 分配 **4→3**、PyTorch allocator 增量峰值 **4 MiB→3 MiB**，kernel 数和逻辑物化量不变；不推广成模型总显存或速度收益。定向验证保留了 TileLang 组合运行及既有优化器调用的超时记录、后续通过的独立复核；没有重跑全量回归，也没有将异常隐藏为跳过。
+
+小型演示只验证固定图的数值、分配和 PyTorch allocator 增量峰值，不做性能排名，也不覆盖历史结果：
+
+```bash
+bash run.sh python tools/memory_planning_demo.py --backend triton
+KERNEL_LAB_PYTHON="$PWD/.venv-wsl-tilelang/bin/python" \
+  bash run.sh python tools/memory_planning_demo.py --backend tilelang
+```
+
+原始结果写入新的 `results/memory_planning/<UTC+uuid>/demo.json`，继续默认留本地，不在首发白名单中。学习过程和本轮实际验证范围见 [学习手册第 25 章](学习手册.md#25-静态内存规划从最后使用到单次调用复用)。
+
 ## 有界稳定性与新调度实验
 
 新入口与结果见 [深化验证报告](深化验证报告.md)。先验证 A/A，再允许配置对照；完整性、数值正确、时间稳定性三个状态分开记录。
@@ -136,7 +175,7 @@ bash run.sh python tools/deepening_benchmark.py --mode schedule --gate 实际通
 
 本轮增强协议的48组控制已全部达标；调度全矩阵触发单worker预算截停，**没有形成完整三进程性能排名**。新配置已通过正确性测试，但不据部分检查点宣布加速。
 
-最新 [候选完整回归](results/deepening_upgrade/regression_candidate_20261024T191730_384603Z.log)：**1264 主测试＋33 subtest**；[原环境默认回归](results/deepening_upgrade/regression_original_20261024T191730_384603Z.log)：**1041 主测试＋33 subtest**，均通过。原依赖环境保留不变。
+2026-10-24 深化阶段的 [候选完整回归](results/deepening_upgrade/regression_candidate_20261024T191730_384603Z.log)：**1264 主测试＋33 subtest**；[原环境默认回归](results/deepening_upgrade/regression_original_20261024T191730_384603Z.log)：**1041 主测试＋33 subtest**，均通过。这些是当时版本的历史全量记录，不冒充新增内存规划之后的全量回归。原依赖环境保留不变。
 
 ## 证据与结果口径
 

@@ -14,6 +14,7 @@ from .frontend import capture_graph
 from .execution import dependency_versions, validate_backend
 from .runtime import CompiledProgram
 from .gemm_schedule import GEMM_POLICY_VERSION
+from .memory_plan import MEMORY_PLAN_VERSION
 from .toolchain import ensure_tool, optimize_graph, source_digest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,18 +45,22 @@ def clear_compilation_cache():
 
 
 def compile_program(fn_or_graph, example_inputs, *, fusion=True, cache=True,
-                    artifact_root=None, backend_target="triton", backend_options=None):
+                    artifact_root=None, backend_target="triton", backend_options=None,
+                    reuse_buffers=False):
     global _HITS, _MISSES
     if type(fusion) is not bool or type(cache) is not bool:
         raise CompileError("fusion/cache switches must be bool")
+    if type(reuse_buffers) is not bool:
+        raise CompileError("reuse_buffers must be bool")
     backend_target, options = validate_backend(backend_target, backend_options)
     versions = dependency_versions(backend_target)
     start = time.perf_counter()
     graph = capture_graph(fn_or_graph, example_inputs, validate_cuda=True)
     binary = ensure_tool()
     identity = {
-        "schema_version": graph["schema_version"], "cache_format_version": 2,
+        "schema_version": graph["schema_version"], "cache_format_version": 3,
         "graph": graph, "fusion": fusion,
+        "reuse_buffers": reuse_buffers, "memory_plan_version": MEMORY_PLAN_VERSION,
         "backend_target": backend_target, "backend_options": options,
         "backend_versions": versions, "gemm_policy_version": GEMM_POLICY_VERSION,
         "python_source_sha256": python_source_digest(), "cpp_source_sha256": source_digest(),
@@ -99,7 +104,8 @@ def compile_program(fn_or_graph, example_inputs, *, fusion=True, cache=True,
         }
         with torch.cuda.device(example_inputs[0].device):
             program = CompiledProgram(schedule, directory, compilation=compilation,
-                                      backend_target=backend_target, backend_options=options)
+                                      backend_target=backend_target, backend_options=options,
+                                      reuse_buffers=reuse_buffers)
         program.compilation["frontend_mlir_codegen_wall_seconds"] = time.perf_counter() - start
         manifest.write_text(json.dumps({"identity": identity, "schedule_sha256": hashlib.sha256(schedule_file.read_bytes()).hexdigest()}, indent=2) + "\n", encoding="utf-8")
         if cache:

@@ -57,6 +57,19 @@
       "original_contribution_boundary": "Liger kernels are called as named external baselines, not presented as locally authored kernels"
     },
     {
+      "repository": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "installed_version": "2.14.1+cu130",
+      "reference_commit": "870a46fc9ea9ac28490b3335da74d955164626df",
+      "verified_on": "2026-10-26",
+      "reference_commit_basis": "Fixed source-reading revision, not asserted to match the installed wheel",
+      "reference_files": ["torch/_inductor/codegen/memory_planning.py"],
+      "reference_symbols": ["LiveRange", "LiveRanges", "MemoryPlanner.compute_live_ranges"],
+      "local_files": ["tensor_compiler/memory_plan.py", "tensor_compiler/runtime.py"],
+      "usage": "Conceptual reference for live intervals, last use and output protection. The local deterministic unit-level slot planner is independently implemented; no Inductor planner code is copied or invoked.",
+      "original_contribution_boundary": "This is a restricted per-call planner for already materialized TCG units, not Inductor's allocator, general bufferization, a cross-call pool or an upstream PyTorch contribution. PyTorch runtime and allocator remain upstream components."
+    },
+    {
       "repository": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
       "reference_commit": "c722f3a5368a9eed2b90c1a14b8eaf17acba3e93",
