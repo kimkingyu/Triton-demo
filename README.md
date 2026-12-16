@@ -24,6 +24,8 @@ TCG MLIR 方言、验证器、DCE 与三类融合 Pass
 - [可复现测评](tools/dual_backend_benchmark.py) 与 [标准库离线审计](tools/dual_backend_audit.py)：冻结源码/依赖、每精度三个串行新进程、保留原始样本与退化。
 - [静态内存规划](tensor_compiler/memory_plan.py)：显式 `reuse_buffers=True`，仅复用一次调用内生命周期不重叠的内部临时缓冲区，保留可观察输出身份；[固定小图演示](tools/memory_planning_demo.py)区分逻辑物化、实际 runtime 分配和 allocator 峰值。
 
+**相关上游报告（独立于本仓库）：** [PyTorch Inductor #203232](https://github.com/pytorch/pytorch/issues/203232)。复现了等价 RoPE 写法触发额外 GPU kernel 的现象，并用对照实验确认已有 GEMV 补丁不覆盖这一情形。
+
 ## 支持范围
 
 | 项目 | Triton | TileLang |
