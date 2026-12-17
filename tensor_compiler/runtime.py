@@ -18,7 +18,7 @@ DTYPES = {"float16": torch.float16, "bfloat16": torch.bfloat16, "float32": torch
 
 class CompiledProgram:
     def __init__(self, schedule, artifact_directory, *, compilation=None,
-                 backend_target="triton", backend_options=None, reuse_buffers=False):
+                 backend_target="triton", backend_options=None, reuse_buffers=False, cuda_rmsnorm=False):
         # The planner validates before code generation or device allocation.
         self._memory_plan = plan_memory(schedule, reuse_buffers=reuse_buffers)
         self._reuse_buffers = reuse_buffers
@@ -31,6 +31,8 @@ class CompiledProgram:
         self.compilation = copy.deepcopy(compilation or {})
         self.backend_target, self.backend_options = validate_backend(backend_target, backend_options)
         self.compilation["gemm_plan"] = plan_gemm_schedule(self._schedule, self.backend_options)
+        self.cuda_rmsnorm = cuda_rmsnorm
+        self.compilation["cuda_rmsnorm"] = cuda_rmsnorm
         self.compilation["reuse_buffers"] = self.reuse_buffers
         self.compilation["memory_plan"] = self.memory_plan
         self.execution = execution_backend(self.backend_target, self.backend_options)
@@ -143,10 +145,23 @@ class CompiledProgram:
                     values[name] = result
                     outputs.append(result)
                     output_slots.append(slot)
-                self.execution.launch(generated, arguments, outputs)
+                dispatch_target = self.backend_target
+                grid, source = list(generated.grid), str(generated.source_path)
+                fallback_reason = None
+                if self.cuda_rmsnorm and generated.unit["kind"] == "rms_norm":
+                    from . import cuda_rmsnorm
+                    eps = self.value_types[generated.unit["nodes"][0]]["attrs"]["eps"]
+                    fallback_reason = cuda_rmsnorm.unsupported_reason(arguments, outputs, eps)
+                    if fallback_reason is None:
+                        grid = cuda_rmsnorm.launch(arguments, outputs, eps)
+                        dispatch_target = "cuda_rmsnorm"
+                        source = str(Path(cuda_rmsnorm.__file__).with_name("cuda_rmsnorm_kernel.cu"))
+                if dispatch_target == self.backend_target:
+                    self.execution.launch(generated, arguments, outputs)
                 self.last_launch_count += 1
-                self.last_launch_trace.append({"unit": generated.unit["id"], "kind": generated.unit["kind"], "grid": list(generated.grid),
-                                               "backend_target": self.backend_target, "source": str(generated.source_path),
+                self.last_launch_trace.append({"unit": generated.unit["id"], "kind": generated.unit["kind"], "grid": grid,
+                                               "backend_target": self.backend_target, "source": source,
+                                               "dispatch_target": dispatch_target, "fallback_reason": fallback_reason,
                                                "gemm_decision": generated.gemm_decision, "output_slots": output_slots,
                                                "scope": "host dispatcher call, not hardware counter"})
         self.call_count += 1
@@ -160,7 +175,7 @@ class CompiledProgram:
         plan = self.memory_plan
         plan_file = save_artifact(destination, "memory_plan.json", json.dumps(plan, indent=2) + "\n")
         report = {
-            "scope": f"static compiler schedule and actual {self.backend_target} compilation artifacts, not hardware profiling",
+            "scope": "static compiler schedule and compilation artifacts from the last executed paths, not hardware profiling",
             "backend_target": self.backend_target, "backend_options": self.backend_options,
             "kernel_count": self.kernel_count, "last_host_dispatch_count": self.last_launch_count,
             "materialized_tensor_count": self.materialized_tensor_count, "logical_materialized_bytes": self.materialized_bytes,
@@ -184,14 +199,22 @@ class CompiledProgram:
                     "path": str(target), "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
                     "bytes": target.stat().st_size,
                 }
-        for unit in self.units:
-            require(unit.last_compiled is not None, "program must execute before exporting compiled artifacts")
+        require(len(self.last_launch_trace) == len(self.units),
+                "program must execute before exporting compiled artifacts")
+        for unit, trace in zip(self.units, self.last_launch_trace, strict=True):
             directory = destination / unit.unit["id"]
             directory.mkdir(exist_ok=True)
-            exported = self.execution.export(unit, directory)
+            if trace["dispatch_target"] == "cuda_rmsnorm":
+                from . import cuda_rmsnorm
+                exported = cuda_rmsnorm.export(directory)
+                options = {"threads_per_block": 256}
+            else:
+                exported = self.execution.export(unit, directory)
+                options = unit.launch_options
             report["units"].append({
                 **exported, "id": unit.unit["id"], "kind": unit.unit["kind"],
-                "backend_target": self.backend_target, "grid": list(unit.grid), "options": unit.launch_options,
+                "backend_target": self.backend_target, "grid": trace["grid"], "options": options,
+                "dispatch_target": trace["dispatch_target"], "fallback_reason": trace["fallback_reason"],
                 "gemm_decision": unit.gemm_decision,
             })
         (destination / "compiled_artifacts.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

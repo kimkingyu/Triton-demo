@@ -1,0 +1,63 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.14.1+cu130",
+  "target": "triton",
+  "dtype": "float32",
+  "scope": "full compiled RMSNorm+SiLU+residual subgraph; 9 alternating batches of 50; stream interval can include host submission gaps; not isolated kernel latency",
+  "cases": [
+    {
+      "shape": [
+        3,
+        257
+      ],
+      "norm_dispatch": {
+        "dsl": "triton",
+        "native": "cuda_rmsnorm"
+      },
+      "stream_interval_us": {
+        "dsl": 79.11295890808105,
+        "native": 88.03839683532715
+      },
+      "host_wall_us": {
+        "dsl": 76.78660000010495,
+        "native": 81.16595999808851
+      }
+    },
+    {
+      "shape": [
+        64,
+        1024
+      ],
+      "norm_dispatch": {
+        "dsl": "triton",
+        "native": "cuda_rmsnorm"
+      },
+      "stream_interval_us": {
+        "dsl": 88.43135833740234,
+        "native": 100.3974437713623
+      },
+      "host_wall_us": {
+        "dsl": 81.49713999955566,
+        "native": 92.72274000068137
+      }
+    },
+    {
+      "shape": [
+        128,
+        4096
+      ],
+      "norm_dispatch": {
+        "dsl": "triton",
+        "native": "cuda_rmsnorm"
+      },
+      "stream_interval_us": {
+        "dsl": 89.69344139099121,
+        "native": 100.06848335266113
+      },
+      "host_wall_us": {
+        "dsl": 84.24588000025324,
+        "native": 92.1397800016166
+      }
+    }
+  ]
+}

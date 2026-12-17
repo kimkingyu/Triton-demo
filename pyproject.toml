@@ -28,6 +28,9 @@ benchmark-reference = ["liger-kernel==0.8.5"]
 [tool.setuptools]
 packages = ["kernel_lab", "tensor_compiler"]
 
+[tool.setuptools.package-data]
+tensor_compiler = ["*.cpp", "*.cu"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]

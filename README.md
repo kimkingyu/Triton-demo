@@ -26,6 +26,19 @@ TCG MLIR 方言、验证器、DCE 与三类融合 Pass
 
 **相关上游报告（独立于本仓库）：** [PyTorch Inductor #203232](https://github.com/pytorch/pytorch/issues/203232)。复现了等价 RoPE 写法触发额外 GPU kernel 的现象，并用对照实验确认已有 GEMV 补丁不覆盖这一情形。
 
+## 手写 CUDA RMSNorm（可选）
+
+从同一个 `torch.compile` 入口运行 FX → MLIR → GPU 调度，支持把满足条件的 FP32/FP16 RMSNorm 单元交给手写 CUDA，其他算子仍由 Triton 或 TileLang 生成。BF16 等不适用输入走所选 DSL；TileLang 混合模式遇到非连续输入时，整个子图显式转到支持步长的 Triton，不做隐式拷贝或 eager 回退。默认不开启，原有用法不变。
+
+```python
+from tensor_compiler import make_backend
+
+backend = make_backend(backend_target="triton", cuda_rmsnorm=True)
+compiled = torch.compile(model, backend=backend, fullgraph=True, dynamic=False)
+```
+
+启用方式、13 项集成测试、113 项原版回归和 RTX 5070 Ti 对照见 [CUDA RMSNorm 验收](CUDA_RMSNORM_VALIDATION.md)。本轮验证接入和数值正确性，没有观察到稳定的子图加速。已有 WSL/Linux 环境可运行 `bash tools/verify_cuda_rmsnorm.sh test`。
+
 ## 支持范围
 
 | 项目 | Triton | TileLang |
